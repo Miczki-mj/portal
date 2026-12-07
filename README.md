@@ -1,5 +1,7 @@
 # Projekt BB
 
+[![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
+
 Lokalny portal informacyjny dla Bielska-Białej z CMS i agentami AI. Pełna specyfikacja: `prompt.md`.
 
 ## Status
@@ -109,3 +111,12 @@ jako procesy w tle, bez konieczności trzymania otwartego terminala).
 
 Patrz `prompt.md`, sekcja 16. Katalog `data/` nigdy nie trafia do repozytorium
 (zawiera bazę danych, media, backupy, logi — patrz `.gitignore`).
+
+## Licencja
+
+Ten projekt jest dostępny na licencji [Apache License 2.0](LICENSE).
+
+## Wkład
+
+Issues i pull requesty są mile widziane. Przed większymi zmianami otwórz
+najpierw issue, aby przedyskutować proponowane zmiany.
