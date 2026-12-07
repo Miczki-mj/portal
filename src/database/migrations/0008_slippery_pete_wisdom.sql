@@ -1,0 +1,1 @@
+ALTER TABLE `articles` ADD `facebook_post_draft` text;
