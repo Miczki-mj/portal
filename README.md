@@ -1,5 +1,6 @@
 # Projekt BB
 
+[![CI](https://github.com/Miczki-mj/portal/actions/workflows/ci.yml/badge.svg)](https://github.com/Miczki-mj/portal/actions/workflows/ci.yml)
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 
 Lokalny portal informacyjny dla Bielska-Białej z CMS i agentami AI. Pełna specyfikacja: `prompt.md`.
