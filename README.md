@@ -1,7 +1,7 @@
 # Projekt BB
 
 [![CI](https://github.com/Miczki-mj/portal/actions/workflows/ci.yml/badge.svg)](https://github.com/Miczki-mj/portal/actions/workflows/ci.yml)
-[![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 Lokalny portal informacyjny dla Bielska-Białej z CMS i agentami AI. Pełna specyfikacja: `prompt.md`.
 
@@ -115,7 +115,7 @@ Patrz `prompt.md`, sekcja 16. Katalog `data/` nigdy nie trafia do repozytorium
 
 ## Licencja
 
-Ten projekt jest dostępny na licencji [Apache License 2.0](LICENSE).
+Ten projekt jest dostępny na licencji [MIT](LICENSE).
 
 ## Wkład
 
